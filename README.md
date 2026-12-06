@@ -209,5 +209,5 @@ OK
 ---
 
 ## 📄 License
-Academic and Commercial Open License &copy; 2026 UniBook Project. Developed for university campus operations.
+Academic and Commercial Open License &copy; 2026 UniBook Project. Developed for university campus operation.
 
